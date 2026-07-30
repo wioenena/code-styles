@@ -408,6 +408,7 @@ csharp_style_allow_blank_line_after_token_in_arrow_expression_clause_experimenta
 dotnet_diagnostic.IDE0005.severity = silent
 dotnet_diagnostic.IDE0050.severity = error
 dotnet_diagnostic.IDE0058.severity = silent
+dotnet_diagnostic.IDE2000.severity = error
 dotnet_diagnostic.CA1305.severity = silent
 dotnet_diagnostic.CA1034.severity = silent
 dotnet_diagnostic.CA1724.severity = silent
